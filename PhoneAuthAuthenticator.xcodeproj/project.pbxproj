@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		E1AB093E2F0D55E500065F71 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1AB09242F0D55E400065F71 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1AB092B2F0D55E400065F71;
+			remoteInfo = PhoneAuthAuthenticator;
+		};
+		E1AB09482F0D55E500065F71 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1AB09242F0D55E400065F71 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1AB092B2F0D55E400065F71;
+			remoteInfo = PhoneAuthAuthenticator;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E1AB092C2F0D55E400065F71 /* PhoneAuthAuthenticator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhoneAuthAuthenticator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1AB093D2F0D55E500065F71 /* PhoneAuthAuthenticatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhoneAuthAuthenticatorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1AB09472F0D55E500065F71 /* PhoneAuthAuthenticatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhoneAuthAuthenticatorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E1AB094F2F0D55E500065F71 /* Exceptions for "PhoneAuthAuthenticator" folder in "PhoneAuthAuthenticator" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E1AB092B2F0D55E400065F71 /* PhoneAuthAuthenticator */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E1AB092E2F0D55E400065F71 /* PhoneAuthAuthenticator */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E1AB094F2F0D55E500065F71 /* Exceptions for "PhoneAuthAuthenticator" folder in "PhoneAuthAuthenticator" target */,
+			);
+			path = PhoneAuthAuthenticator;
+			sourceTree = "<group>";
+		};
+		E1AB09402F0D55E500065F71 /* PhoneAuthAuthenticatorTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PhoneAuthAuthenticatorTests;
+			sourceTree = "<group>";
+		};
+		E1AB094A2F0D55E500065F71 /* PhoneAuthAuthenticatorUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PhoneAuthAuthenticatorUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E1AB09292F0D55E400065F71 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB093A2F0D55E500065F71 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB09442F0D55E500065F71 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E1AB09232F0D55E400065F71 = {
+			isa = PBXGroup;
+			children = (
+				E1AB092E2F0D55E400065F71 /* PhoneAuthAuthenticator */,
+				E1AB09402F0D55E500065F71 /* PhoneAuthAuthenticatorTests */,
+				E1AB094A2F0D55E500065F71 /* PhoneAuthAuthenticatorUITests */,
+				E1AB092D2F0D55E400065F71 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E1AB092D2F0D55E400065F71 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E1AB092C2F0D55E400065F71 /* PhoneAuthAuthenticator.app */,
+				E1AB093D2F0D55E500065F71 /* PhoneAuthAuthenticatorTests.xctest */,
+				E1AB09472F0D55E500065F71 /* PhoneAuthAuthenticatorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E1AB092B2F0D55E400065F71 /* PhoneAuthAuthenticator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1AB09502F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticator" */;
+			buildPhases = (
+				E1AB09282F0D55E400065F71 /* Sources */,
+				E1AB09292F0D55E400065F71 /* Frameworks */,
+				E1AB092A2F0D55E400065F71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E1AB092E2F0D55E400065F71 /* PhoneAuthAuthenticator */,
+			);
+			name = PhoneAuthAuthenticator;
+			packageProductDependencies = (
+			);
+			productName = PhoneAuthAuthenticator;
+			productReference = E1AB092C2F0D55E400065F71 /* PhoneAuthAuthenticator.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E1AB093C2F0D55E500065F71 /* PhoneAuthAuthenticatorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1AB09552F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticatorTests" */;
+			buildPhases = (
+				E1AB09392F0D55E500065F71 /* Sources */,
+				E1AB093A2F0D55E500065F71 /* Frameworks */,
+				E1AB093B2F0D55E500065F71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E1AB093F2F0D55E500065F71 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E1AB09402F0D55E500065F71 /* PhoneAuthAuthenticatorTests */,
+			);
+			name = PhoneAuthAuthenticatorTests;
+			packageProductDependencies = (
+			);
+			productName = PhoneAuthAuthenticatorTests;
+			productReference = E1AB093D2F0D55E500065F71 /* PhoneAuthAuthenticatorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E1AB09462F0D55E500065F71 /* PhoneAuthAuthenticatorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1AB09582F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticatorUITests" */;
+			buildPhases = (
+				E1AB09432F0D55E500065F71 /* Sources */,
+				E1AB09442F0D55E500065F71 /* Frameworks */,
+				E1AB09452F0D55E500065F71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E1AB09492F0D55E500065F71 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E1AB094A2F0D55E500065F71 /* PhoneAuthAuthenticatorUITests */,
+			);
+			name = PhoneAuthAuthenticatorUITests;
+			packageProductDependencies = (
+			);
+			productName = PhoneAuthAuthenticatorUITests;
+			productReference = E1AB09472F0D55E500065F71 /* PhoneAuthAuthenticatorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1AB09242F0D55E400065F71 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					E1AB092B2F0D55E400065F71 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					E1AB093C2F0D55E500065F71 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = E1AB092B2F0D55E400065F71;
+					};
+					E1AB09462F0D55E500065F71 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = E1AB092B2F0D55E400065F71;
+					};
+				};
+			};
+			buildConfigurationList = E1AB09272F0D55E400065F71 /* Build configuration list for PBXProject "PhoneAuthAuthenticator" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E1AB09232F0D55E400065F71;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E1AB092D2F0D55E400065F71 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E1AB092B2F0D55E400065F71 /* PhoneAuthAuthenticator */,
+				E1AB093C2F0D55E500065F71 /* PhoneAuthAuthenticatorTests */,
+				E1AB09462F0D55E500065F71 /* PhoneAuthAuthenticatorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1AB092A2F0D55E400065F71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB093B2F0D55E500065F71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB09452F0D55E500065F71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E1AB09282F0D55E400065F71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB09392F0D55E500065F71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1AB09432F0D55E500065F71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E1AB093F2F0D55E500065F71 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1AB092B2F0D55E400065F71 /* PhoneAuthAuthenticator */;
+			targetProxy = E1AB093E2F0D55E500065F71 /* PBXContainerItemProxy */;
+		};
+		E1AB09492F0D55E500065F71 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1AB092B2F0D55E400065F71 /* PhoneAuthAuthenticator */;
+			targetProxy = E1AB09482F0D55E500065F71 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E1AB09512F0D55E500065F71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PhoneAuthAuthenticator/PhoneAuthAuthenticator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhoneAuthAuthenticator/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1AB09522F0D55E500065F71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PhoneAuthAuthenticator/PhoneAuthAuthenticator.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhoneAuthAuthenticator/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E1AB09532F0D55E500065F71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E1AB09542F0D55E500065F71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E1AB09562F0D55E500065F71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticatorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhoneAuthAuthenticator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhoneAuthAuthenticator";
+			};
+			name = Debug;
+		};
+		E1AB09572F0D55E500065F71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticatorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhoneAuthAuthenticator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhoneAuthAuthenticator";
+			};
+			name = Release;
+		};
+		E1AB09592F0D55E500065F71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticatorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhoneAuthAuthenticator;
+			};
+			name = Debug;
+		};
+		E1AB095A2F0D55E500065F71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Feyi.PhoneAuthAuthenticatorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhoneAuthAuthenticator;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E1AB09272F0D55E400065F71 /* Build configuration list for PBXProject "PhoneAuthAuthenticator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1AB09532F0D55E500065F71 /* Debug */,
+				E1AB09542F0D55E500065F71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1AB09502F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1AB09512F0D55E500065F71 /* Debug */,
+				E1AB09522F0D55E500065F71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1AB09552F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticatorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1AB09562F0D55E500065F71 /* Debug */,
+				E1AB09572F0D55E500065F71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1AB09582F0D55E500065F71 /* Build configuration list for PBXNativeTarget "PhoneAuthAuthenticatorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1AB09592F0D55E500065F71 /* Debug */,
+				E1AB095A2F0D55E500065F71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1AB09242F0D55E400065F71 /* Project object */;
+}
